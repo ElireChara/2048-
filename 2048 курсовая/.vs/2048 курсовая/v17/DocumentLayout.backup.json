@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}|Form",
+      "RelativeMoniker": "D:0:0:{B017CD2E-301C-4B12-8881-CA8E5A6ADAFB}|2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj|solutionrelative:2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyForm.h",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-05T13:43:32.68Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-01-25T20:14:36.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2026-01-25T20:14:32.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyForm.resx",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-25T19:12:38.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyForm.cpp",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-05T13:42:56.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyForm.h [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "RelativeDocumentMoniker": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h",
+              "ToolTip": "C:\\Users\\Vladimir\\Desktop\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F 26.05.2024\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "2048 \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\MyForm.h [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-05T13:43:20.256Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

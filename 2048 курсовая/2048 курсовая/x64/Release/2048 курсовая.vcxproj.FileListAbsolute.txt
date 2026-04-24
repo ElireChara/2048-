@@ -1,0 +1,3 @@
+C:\Users\Vladimir\Desktop\2048 курсовая 26.05.2024\2048 курсовая\2048 курсовая\x64\Release\2048 курсовая.vcxproj.AssemblyReference.cache
+C:\Users\Vladimir\Desktop\2048 курсовая 26.05.2024\2048 курсовая\2048 курсовая\x64\Release\My2048курсовая.MyForm.resources
+C:\Users\Vladimir\Desktop\2048 курсовая 26.05.2024\2048 курсовая\2048 курсовая\x64\Release\2048 курсовая.vcxproj.GenerateResource.cache
